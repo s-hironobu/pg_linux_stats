@@ -111,5 +111,6 @@ testdb=# select * from pg_free();
 ```
 
 ## Change Log
+ - 30 Nov, 2026: Supported PG18,19.
  - 16 Sep, 2024: Supported PG17.
  - 28 Mar, 2024: Version 1.0 Released.

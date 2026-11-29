@@ -12,6 +12,10 @@
 
 #include "nodes/pg_list.h"
 #include "utils/builtins.h"
+#if PG_VERSION_NUM >= 190000
+#include "utils/tuplestore.h"
+#include "access/htup_details.h"
+#endif
 #include "funcapi.h"
 #include "tcop/utility.h"
 #include "pgstat.h"
